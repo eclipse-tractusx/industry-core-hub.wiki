@@ -72,7 +72,7 @@ You’ll use:
 }
 ```
 
-3. **Open your favorite AI assistant** (e.g. ChatGPT) and prompt it:
+3. **Open your favorite AI assistant** (e.g. ChatGPT) and prompt it (you can change the material quantity):
 
     > "Generate a new vehicle part in the same JSON format below. Give it a unique name, a short technical description, and define at least 4 different materials with their share. Keep the structure the same."
 
