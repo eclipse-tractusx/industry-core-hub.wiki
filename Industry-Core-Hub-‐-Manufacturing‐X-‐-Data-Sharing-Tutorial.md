@@ -35,20 +35,42 @@ You’ll use:
 
 2. A dialog will appear with a JSON template like this:
 
-    ```json
+```json
+{
+  "manufacturerId": "BPNL000000000000",
+  "manufacturerPartId": "TX-4003",
+  "name": "Example Part Name",
+  "description": "Detailed description of the example part.",
+  "category": "example-category",
+  "materials": [
     {
-      "manufacturerPartId": "AUT_309XJ",
-      "name": "Front Stabilizer Link Arm",
-      "category": "Automotive Suspension Components",
-      "bpns": "BPNS00000672B5KD",
-      "description": "Precision-engineered stabilizer link arm for front suspension systems, ensuring optimal handling and reduced body roll.",
-      "materials": [],
-      "width": { "value": 45.0, "unit": "mm" },
-      "height": { "value": 60.0, "unit": "mm" },
-      "length": { "value": 320.0, "unit": "mm" },
-      "weight": { "value": 2.1, "unit": "kg" }
+      "name": "Aluminum",
+      "share": 80
+    },
+    {
+      "name": "Rubber",
+      "share": 20
     }
-    ```
+  ],
+  "bpns": "BPNS000000000ZZ",
+  "width": {
+    "value": 200,
+    "unit": "mm"
+  },
+  "height": {
+    "value": 100,
+    "unit": "mm"
+  },
+  "length": {
+    "value": 50,
+    "unit": "mm"
+  },
+  "weight": {
+    "value": 5,
+    "unit": "kg"
+  }
+}
+```
 
 3. **Open your favorite AI assistant** (e.g. ChatGPT) and prompt it:
 
