@@ -10,7 +10,7 @@ This challenge is designed for **business users**, not developers — no coding,
 
 - How to **create digital parts** using structured data (JSON)
 - Why structured data is key for future manufacturing collaboration
-- How to **share your product** with partners
+- How to **share your product** with partners with TWO CLICK, using the Industry Core Hub
 - How to **explore and consume** digital twin data using tools like Postman
 
 ---
