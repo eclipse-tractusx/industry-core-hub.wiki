@@ -2,7 +2,7 @@
 
 Welcome to the **Industry Core Hub Workshop** — your entry point into the world of **Digital Twins** and **Data Spaces** using **Eclipse Tractus-X** technology. You will step into the role of a **digital product creator**, crafting your own unique vehicle part and experiencing how **data sharing across company boundaries** works in a secure and collaborative way.
 
-This challenge is designed for **business users**, not developers — no coding, no installations. Just creativity, curiosity, and a bit of AI help.
+This challenge is designed for **business users**, not developers — no coding, no complex installations. Just creativity, curiosity, and a bit of AI help.
 
 ---
 
