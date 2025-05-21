@@ -37,7 +37,6 @@ You’ll use:
 
 ```json
 {
-  "manufacturerId": "BPNL000000000000",
   "manufacturerPartId": "TX-4003",
   "name": "Example Part Name",
   "description": "Detailed description of the example part.",
