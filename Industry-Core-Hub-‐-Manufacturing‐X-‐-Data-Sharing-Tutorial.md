@@ -100,14 +100,17 @@ You’ll use:
 4. Choose your partner and confirm.
 
 ✅ That’s it — behind the scenes, the backend has:
-- Created a **Digital Twin**
-- Added a **Submodel** (PartTypeInformation v1.0.0)
-- Set up **EDC access control**
+- Checked if your Digital Twin Registry is reachable via the EDC Connector.
+- Created a **Digital Twin** with the IDTA AAS 3.0 Specification + CX-0002 Specifications
+- Added a **Submodel** (PartTypeInformation v1.0.0) (Industry Core Standard)
+- Set up **EDC access control** (based on configured policies)
 - Tracked **sharing status**
 
 If any step fails, it can be resumed automatically.
 
-All of this is powered by the **Eclipse Tractus-X SDK**, which developers are using to build reference implementations and future integrations into ERP and IMDS systems.
+All of this is powered by the **Eclipse Tractus-X SDK**, which developers are using to build reference implementations and future integrations into ERP and (e.g. IMDS systems).
+
+It is easy for you to manage the information when the parts are in "Catalog" or "Type" level, you are able to see the information faster and it is easier to share. Also no "instance" twin is needed to be created always, it can be abstracted in the type.
 
 ---
 
@@ -118,9 +121,12 @@ All of this is powered by the **Eclipse Tractus-X SDK**, which developers are us
 1. Download the **API walkthrough collection** (link will be provided).
    - Compatible with **Postman**, **Bruno**, or **Insomnia**.
 
-2. Follow the steps in the collection to:
+2. Follow the steps in the collection [Our walk though collections]() to:
 
-   - 🔎 **Search the catalog** for available digital twins.
+> [!IMPORTANT]
+> The walk through collection will not require that you copy and paste stuff, just follow the steps in order please.
+
+   - 🔎 **Search the catalog** for available digital twin registries (AAS-REST).
    - ✅ **Agree to the default usage policy**.
    - 🔐 **Request a token** to access shared twins.
    - 📄 **Inspect the digital twin information**.
